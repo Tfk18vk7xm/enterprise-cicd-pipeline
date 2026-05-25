@@ -1,0 +1,4 @@
+[
+  "test_app.py::test_health",
+  "test_app.py::test_users"
+]
